@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    let total = 0;
+
+    for (let number = 1; number <= 50; number++) {
+
+        if (number % 3 === 0 && number % 5 === 0) {
+            console.log("FizzBuzz");
+
+        } else if (number % 3 === 0) {
+            console.log("Fizz");
+            total += number;   
+
+        } else if (number % 5 === 0) {
+            console.log("Buzz");
+
+        } else {
+            console.log(number);
+        }
+    }
+
+    console.log("Tổng các số chia hết cho 3 nhưng không chia hết cho 5 là: " + total);
+
+    </script>
+</body>
+</html>
